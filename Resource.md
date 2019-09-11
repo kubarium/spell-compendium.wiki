@@ -1,0 +1,1 @@
+Use https://github.com/metafizzy/packery to arrange spell cards in print preview.
